@@ -1,0 +1,12 @@
+{"id": 1,"image": "assets/sci/sci_atomic.png","nome": "Sci Atomic","descrizione": "Sci Atomic Redster X9 Revoshock con attacco I 12 GW","prezzo": 500}
+{"id": 2,"image": "assets/sci/sci_head.png","nome": "Sci Head","descrizione": "Sci Head WC REBELS E-RACE SW+FF ST 14 - Unisex- EMC- Graphene Worldcup Sandwich Cap Construction- RD Race Structured UHM C Base","prezzo": 600}
+{"id": 3,"image": "assets/sci/sci_rossignol.png","nome": "Sci Rossignol","descrizione": "Sci Rossignol Hero Elite LT TI KONECT SPX 14 GW B8 - Unisex - Tecnologia LCT - Livello avanzato - Peso 4600g","prezzo": 800}
+{"id": 4,"image": "assets/scarponi/scarponi_salomon_280.png","nome": "Scarponi Salomon","descrizione": "Scarponi sci Salomon S/PRO SUPRA X100 GW M - Rigidità : media- Terreno di montagna: All- Mountain","prezzo": 280}
+{"id": 5,"image": "assets/scarponi/scarponi_lange.png","nome": "Scarponi Lange","descrizione": "Scarponi Lange World Cup RS è più aerodinamico che mai grazie alla partnership con il team di Formula 1 Sauber-Alfa Romeo Racing.","prezzo": 200}
+{"id": 6,"image": "assets/scarponi/scarponi_atomic_400.png","nome": "Scarponi Atomic","descrizione": "Scarponi sci Atomic HAWX PRIME 110X BOA GW - Memory fit - Pianta media - Sistema calzata Boa Alpine","prezzo": 400}
+{"id": 7,"image": "assets/caschi/casco_atomic_110.png","nome": "Casco Atomic","descrizione": "Casco sci Atomic NOMAD","prezzo": 80}
+{"id": 8,"image": "assets/caschi/casco_maschera.jpg","nome": "Casco Lixada","descrizione": "Casco Sci Lixada, Scocca In Abs Con Eps Ad Alta Densità - Imbottitura Interna Comoda, Traspirante E Lavabile - Orecchie Ergonomiche In Morbida Pelliccia Ecologica","prezzo": 100}
+{"id": 9,"image": "assets/caschi/casco_oakley_80.png","nome": "Casco Oakley","descrizione": "Casco Sci Oakley Mod3, Sistema calzata Boa 360 - Imbottitura Polartec e Power Grid","prezzo": 144}
+{"id": 10,"image": "assets/bastoncini/bastoncini_head.png","nome": "Bastoncini Head","descrizione": "Bastoncini Sci Head World Cup Sl - Unisex - Puntale In Carburo Di Tungsteno - Mini Rotella Race - Alluminio 7075","prezzo": 64}
+{"id": 11,"image": "assets/bastoncini/bastoncini_leki.png","nome": "Bastoncini Leki","descrizione": "Bastoncini sci Leki CARBON 12 3D - Unisex","prezzo": 120}
+{"id": 12,"image": "assets/maschere/maschera_salomon.png","nome": "Maschera Salomon","descrizione": "Maschera Sci Salomon Aksium 2.0 S - Unisex - Elastico Regolabile Con Logo - Montatura Flessibile - Design Accattivante","prezzo": 56}

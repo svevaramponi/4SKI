@@ -1,0 +1,1 @@
+{"id": 13,"image": "assets/sci/locandina1.png","nome": "EVENTO","descrizione": "Gita in giornata a Cervinia, incluso nel prezzo trasporto, skipass e assicurazione","prezzo": 55}

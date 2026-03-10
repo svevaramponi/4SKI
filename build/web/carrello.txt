@@ -1,0 +1,1 @@
+{"importo":580,"nome":"carrello1","articoli":[{"image":"assets/caschi/casco_atomic_110.png","descrizione":"Casco sci Atomic NOMAD","taglia":"M","prezzo":80,"nome":"Casco Atomic","id":7,"quantita":1},{"image":"assets/sci/sci_atomic.png","descrizione":"Sci Atomic Redster X9 Revoshock con attacco I 12 GW","taglia":"S","prezzo":500,"nome":"Sci Atomic","id":1,"quantita":1}]}
